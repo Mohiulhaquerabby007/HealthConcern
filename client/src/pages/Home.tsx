@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Activity, ShieldClass, MapPin } from 'lucide-react';
+import { Activity, Shield, MapPin } from 'lucide-react';
 
 const Home: React.FC = () => {
   const navigate = useNavigate();
@@ -32,7 +32,7 @@ const Home: React.FC = () => {
 
         <div className="flex flex-col sm:flex-row gap-4">
           <button onClick={() => navigate('/login')} className="flex items-center gap-2 px-8 py-4 bg-teal-600 hover:bg-teal-700 text-white rounded-xl shadow-lg hover:shadow-teal-500/30 transition text-lg font-medium">
-            <ShieldClass size={20} />
+            <Shield size={20} />
             User Portal
           </button>
           <button className="flex items-center gap-2 px-8 py-4 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-teal-700 dark:text-teal-400 border border-slate-200 dark:border-slate-700 rounded-xl shadow transition text-lg font-medium">
