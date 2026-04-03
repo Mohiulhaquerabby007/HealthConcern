@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+.DS_Store
+
+# End of file
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

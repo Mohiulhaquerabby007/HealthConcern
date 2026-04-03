@@ -1,0 +1,12 @@
+{
+  "name": "healthconcern-root",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "echo \"Please run 'cd server' then 'npm run dev', and in a new terminal 'cd client' then 'npm run dev'\""
+  },
+  "dependencies": {
+    "mongodb": "^7.1.1"
+  }
+}
