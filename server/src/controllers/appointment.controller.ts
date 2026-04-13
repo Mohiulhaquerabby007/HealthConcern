@@ -4,7 +4,7 @@ import User from '../models/user.model';
 
 export const bookAppointment = async (req: Request, res: Response): Promise<any> => {
   try {
-    const userIdString = (req as any).user.user_id; 
+    const userIdString = (req as any).user.user_id;
     const user = await User.findOne({ firebaseUid: userIdString });
     if (!user) return res.status(404).json({ success: false, message: 'User not found' });
 
@@ -28,7 +28,7 @@ export const bookAppointment = async (req: Request, res: Response): Promise<any>
 
 export const getUserAppointments = async (req: Request, res: Response): Promise<any> => {
   try {
-    const userIdString = (req as any).user.user_id; 
+    const userIdString = (req as any).user.user_id;
     const user = await User.findOne({ firebaseUid: userIdString });
     if (!user) return res.status(404).json({ success: false, message: 'User not found' });
 
